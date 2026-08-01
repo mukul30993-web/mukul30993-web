@@ -1,24 +1,41 @@
+# Hi 👋, I'm Mukul
 
-👋 Hi, I'm Mukul
+## Python Backend Developer | Web Developer
 
-💻 Python Backend Developer
+Passionate about building modern web applications using Python and Flask. I enjoy creating responsive web applications, REST APIs, and database-driven projects.
 
-🚀 Tech Stack
-Python
-Flask
-MongoDB
-MySQL
-REST API
-Git
-GitHub
+## 🚀 Tech Stack
 
-📚 Currently Learning
-• DSA
-• Node.js
-• MongoDB
+### Languages
+- Python
+- HTML
+- CSS
+- JavaScript
+- SQL
 
-📊 GitHub Stats
+### Backend
+- Flask
+- REST APIs
 
-🔥 GitHub Streak
+### Database
+- MySQL
+- MongoDB
 
-🏆 LeetCode
+### Tools
+- Git
+- GitHub
+- VS Code
+- Postman
+
+## 📂 Featured Projects
+- Typing Master
+- Weather App
+- Expense Tracker
+- NoteVault
+- Student Management System
+- Professional Calculator
+
+## 📫 Connect with Me
+- GitHub: https://github.com/mukul30993-web
+- LinkedIn: https://www.linkedin.com/in/mukul-1947192b2/
+- Email: mukul30993@gmail.com
