@@ -44,6 +44,19 @@ I’m a Python Backend Developer focused on creating practical, responsive, and 
 
 ---
 
+## GitHub Stats
+
+<p align="center">
+  <img height="160" src="https://github-readme-stats.vercel.app/api?username=mukul30993-web&show_icons=true&theme=tokyonight&hide_border=true" />
+  <img height="160" src="https://github-readme-streak-stats.herokuapp.com/?user=mukul30993-web&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=mukul30993-web&theme=tokyo-night&hide_border=true" />
+</p>
+
+---
+
 ## Connect
 
 <p align="center">
@@ -59,4 +72,10 @@ I’m a Python Backend Developer focused on creating practical, responsive, and 
   <a href="mailto:mukul30993@gmail.com">
     <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
   </a>
+</p>
+
+---
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
 </p>
