@@ -1,69 +1,99 @@
-<h1 align="center">Mukul</h1>
+# 👋 Hi, I'm Mukul
 
-<p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&duration=2200&pause=900&color=58A6FF&center=true&vCenter=true&width=650&lines=Python+Backend+Developer;Web+Developer;Flask+%7C+REST+APIs+%7C+MySQL+%7C+MongoDB" alt="Typing SVG" />
-</p>
+<div align="center">
 
-<p align="center">
-  Building clean, scalable, and modern web applications with Python and Flask.
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=25&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Python+Backend+Developer;Flask+%7C+MySQL+%7C+MongoDB;Building+Modern+Web+Applications" alt="Typing SVG" />
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Python-0D1117?style=for-the-badge&logo=python&logoColor=white" />
-  <img src="https://img.shields.io/badge/Flask-0D1117?style=for-the-badge&logo=flask&logoColor=white" />
-  <img src="https://img.shields.io/badge/REST%20APIs-0D1117?style=for-the-badge&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/MySQL-0D1117?style=for-the-badge&logo=mysql&logoColor=white" />
-  <img src="https://img.shields.io/badge/MongoDB-0D1117?style=for-the-badge&logo=mongodb&logoColor=white" />
-</p>
+### Building practical, responsive & database-driven web applications.
+
+[![GitHub](https://img.shields.io/badge/GitHub-mukul30993--web-181717?style=for-the-badge&logo=github)](https://github.com/mukul30993-web)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mukul-1947192b2/)
+
+</div>
 
 ---
 
-## About
+## 🚀 About Me
 
-I’m a Python Backend Developer focused on creating practical, responsive, and database-driven web applications.
+I'm a Python Backend Developer focused on building practical web applications with clean code, responsive interfaces, and database integration.
 
----
-
-## Featured Work
-
-- **Typing Master** — typing practice app.
-- **Weather App** — live weather updates.
-- **Expense Tracker** — personal expense management.
-- **NoteVault** — notes organization app.
-- **Student Management System** — student record management.
-- **Professional Calculator** — clean utility project.
+- 🐍 Interested in Python backend development.
+- ⚙️ Working with Flask and database-driven applications.
+- 🗄️ Experience building projects using MySQL and MongoDB.
+- 🌐 Interested in REST APIs and web technologies.
+- 💻 Building projects to strengthen my development skills.
+- 🎯 Focused on growing as a professional software developer.
 
 ---
 
-## Tech Stack
+## 🧩 Featured Projects
 
-**Languages:** Python, HTML, CSS, JavaScript, SQL  
-**Backend:** Flask, REST APIs  
-**Database:** MySQL, MongoDB  
-**Tools:** Git, GitHub, VS Code, Postman
-
----
-
-
-## Connect
-
-<p align="center">
-  <a href="https://github.com/mukul30993-web">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
-  </a>
-  <a href="https://www.linkedin.com/in/mukul-1947192b2/">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
-  <a href="https://leetcode.com/u/MUKUL33113/">
-    <img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" />
-  </a>
-  <a href="mailto:mukul30993@gmail.com">
-    <img src="https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white" />
-  </a>
-</p>
+| Project | Description | Technologies |
+|---|---|---|
+| ⌨️ **Typing Master** | Typing speed test with WPM, accuracy and leaderboard. | Python, Flask, MySQL |
+| 🌦️ **Weather Dashboard** | Weather updates, forecasts and air quality information. | Python, Flask, JavaScript |
+| 💰 **Expense Tracker** | Expense management, budget alerts and email reports. | Python, Flask, CSV |
+| 📝 **NoteVault** | Personal notes management application. | Python, Flask, MySQL |
+| 🎓 **Student Management** | Student record management system. | Python, Flask, SQLite |
+| 🧮 **Calculator Pro** | Modern calculator application. | HTML, CSS, JavaScript |
 
 ---
 
-<p align="center">
-  <img src="https://raw.githubusercontent.com/platane/snk/output/github-contribution-grid-snake-dark.svg" alt="snake animation" />
-</p>
+## 🛠️ Technical Skills
+
+### Programming Languages
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+
+### Backend Development
+![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge)
+
+### Databases
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+
+### Tools & Platforms
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+---
+
+## 📊 GitHub Statistics
+
+<div align="center">
+
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=mukul30993-web&show_icons=true&theme=github_dark&hide_border=true&rank_icon=github" />
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=mukul30993-web&layout=compact&theme=github_dark&hide_border=true" />
+
+<br/>
+
+<img src="https://streak-stats.demolab.com?user=mukul30993-web&theme=github-dark-blue&hide_border=true" />
+
+</div>
+
+---
+
+## 🤝 Connect With Me
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/mukul30993-web)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mukul-1947192b2/)
+
+</div>
+
+---
+
+<div align="center">
+
+### 💡 Building. Learning. Improving.
+
+*Thanks for visiting my GitHub profile!*
+
+</div>
